@@ -1,0 +1,36 @@
+\subsection{An invariant convex potential}
+The comparison with the cotangent bundle requires control of the
+gradient along whole facets. The same choice will control the ends of
+the polytope cycles in Section~\ref{sec:markedpaths}.
+For $u\in M_{\mathbb R}$ put $a_i(u)=\langle u,v_i\rangle$.
+The largest monomials of $W$ at logarithmic radius $u$ are
+those attaining $h_\Delta(u)=\max_i a_i(u)$. Write
+$Q^\circ=\{h_\Delta\le1\}$ for the polar polytope.
+Write $\operatorname{Star}(v_i)$ for the union of all maximal cones
+containing $v_i$.
+
+\begin{lemma}\label{lem:adapted}
+There is a smooth $G$-invariant function $\Phi$ on $M_{\mathbb R}$ with
+uniform positive lower and finite upper Hessian bounds, equal outside
+a ball to a positive function $\phi_\infty$ homogeneous of degree two.
+On each facet $\{a_i=1\}$ of $Q^\circ$ one has
+$d\phi_\infty\in\operatorname{int}\operatorname{Star}(v_i)$.
+In particular, at large radius the smallest cone containing $d\Phi(u)$
+contains every maximizing ray.
+\end{lemma}
+\begin{proof}
+Choose a $G$-invariant Euclidean norm. Begin with the two-homogeneous function
+\[
+ \phi(u)=B(u)^{2/p},\qquad
+ B(u)=\sum_i\max(a_i(u),0)^p+\varepsilon\|u\|^p .
+\]
+Take $p$ large and even, then $\varepsilon>0$ small. On the facet $a_i=1$ of $Q^\circ$, the vector $\sum_j\max(a_j,0)^{p-1}v_j$ lies in the interior of the union of the maximal cones containing $v_i$. Indeed in any contrary sequence with $p\to\infty$ take a convergent subsequence of points and weights. Only the maximizing rays at the limit can have positive limiting weights, and the weight at $v_i$ is one. Those rays span a simplicial fan cone. The limit vector therefore lies in the relative interior of a cone containing $v_i$, disjoint from every maximal cone omitting $v_i$. Compactness now allows the $\varepsilon$ term and a small smooth angular perturbation. The resulting gradient has the required property by homogeneity.
+
+This choice is adapted in the sense used for the small mirror. At an interior test point of a face contained in $k$ facets, $B<k+1/2$ for the choices just made, whereas $B\ge k+1$ on its boundary. Weighted Cauchy--Schwarz in the second derivative gives
+\[
+ D^2\phi(u)[v,v]\ \ge\ 2 B(u)^{2/p-1}\varepsilon\|u\|^{p-2}\|v\|^2
+ \qquad (u\ne0).
+\]
+Thus strict convexity gives an interior minimum on every positive-dimensional proper face. Smoothing on the sphere in $C^2$ preserves the Hessian bound and the strict face inequalities. Use invariant smoothing kernels, or average the smooth approximations over the finite group. One may smooth at the origin by convolution inside a ball and interpolate on a fixed annulus, where the convolution is arbitrarily close in $C^2$. The resulting $\Phi$ has a proper invertible gradient and agrees with the chosen homogeneous end at infinity.
+Write $\phi_\infty$ for this smooth homogeneous end.
+\end{proof}

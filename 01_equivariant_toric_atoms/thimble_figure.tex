@@ -1,31 +1,35 @@
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[x=1.05cm,y=1.05cm,line cap=round,line join=round,
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
                     every node/.style={font=\small}]
-  \begin{scope}
-    \draw[black!55] (0,0) circle (1.30);
-    \draw[thick] (-.66,.02) -- (-.38,.08)
-       .. controls (.20,.20) and (.51,.19) .. (20:.91) -- (20:1.30);
-    \fill (-.66,.02) circle (1.6pt);
-    \node[below right,inner sep=2pt] at (-.66,-.04) {$u_s=u_t$};
-    \filldraw[fill=white] (1.30,0) circle (1.8pt);
-    \node[below right,inner sep=2pt] at (1.30,0) {$R$};
-    \node at (0,-1.58) {$\pi$};
-  \end{scope}
-  \begin{scope}[xshift=4cm]
-    \draw[black!55] (0,0) circle (1.30);
-    \draw[thick] (-.66,.20) -- (-.38,.26)
-       .. controls (.20,.38) and (.51,.36) .. (29:.91) -- (29:1.30);
-    \fill (-.66,.20) circle (1.6pt);
-    \node[above,inner sep=2pt] at (-.66,.23) {$u'_t$};
-    \draw[thick] (-.66,-.14) -- (-.38,-.08)
-       .. controls (.20,.04) and (.51,.07) .. (12:.91) -- (12:1.30);
-    \fill (-.66,-.14) circle (1.6pt);
-    \node[below,inner sep=2pt] at (-.66,-.17) {$u'_s$};
-    \filldraw[fill=white] (1.30,0) circle (1.8pt);
-    \node[below right,inner sep=2pt] at (1.30,0) {$R$};
-    \node at (0,-1.58) {$\pi'$};
-  \end{scope}
+\foreach \offset in {0,4.45,8.9}{
+ \begin{scope}[xshift=\offset cm]
+ \draw[black!55] (0,0) circle (1.43);
+ \filldraw[fill=white] (1.43,0) circle (1.85pt);
+ \node[right,inner sep=3pt] at (1.43,0) {$R$};
+ \end{scope}
+}
+\draw[thick] (-.60,.03) -- (-.34,.095)
+ .. controls (.10,.21) and (.48,.23) .. (24:1) -- (24:1.43);
+\fill (-.60,.03) circle (1.65pt);
+\node[below] at (-.28,-.08) {$u_s=u_t$};
+\node at (0,-1.81) {common path};
+\foreach \offset/\lo/\hi in {4.45/s/t,8.9/t/s}{
+ \begin{scope}[xshift=\offset cm]
+ \draw[thick] (-.60,.25) -- (-.34,.315)
+  .. controls (.10,.42) and (.48,.37) .. (36:1) -- (36:1.43);
+ \draw[thick] (-.60,-.19) -- (-.34,-.125)
+  .. controls (.10,.00) and (.48,.11) .. (12:1) -- (12:1.43);
+ \fill (-.60,.25) circle (1.65pt);
+ \fill (-.60,-.19) circle (1.65pt);
+ \node[above] at (-.60,.25) {$\hi$};
+ \node[below] at (-.60,-.19) {$\lo$};
+ \node at (0,-1.81) {$HW^*(D_\hi,D_\lo)=0$};
+ \end{scope}
+}
 \end{tikzpicture}
-\caption{Images of two disjoint vanishing disks in the base. Under $\pi$ the disks follow one path from their common critical value. Under $\pi'$ the same disks follow separate paths, in either prescribed order. The open circle marks the value of the reference fibre.}\label{fig:commonpaths}
+\caption{Three projections of the same pair of disks. The open circle
+marks the page. In each separated picture the disk with the higher
+end has no morphisms to the one below it.}
+\label{fig:commonpaths}
 \end{figure}

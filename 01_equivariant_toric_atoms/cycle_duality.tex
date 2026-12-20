@@ -1,0 +1,79 @@
+\subsection{Ample line bundles and their mirror cycles}\label{sec:cycledual}
+
+Which bundle does the cycle of an ample $L$ represent? The
+answer is $L^\vee$. On $\mathbb P^1$ one can see the dual by
+counting turns around the origin.
+
+Write $W=x+q/x$, $q>0$, and orient $\Gamma_{\mathbb R}$ from
+zero to infinity. Use $m=\arg(x)/(2\pi)$ and $y=-\log|x|$.
+For $k>0$ the sheaf of $\mathcal O(k)$ is costandard on
+$(0,k)$, projected to the angle circle \cite[\S3.1]{Fang}.
+The outward conormal at $k$ points towards $x=0$, so the
+oriented interval runs from $k$ to zero. Its cycle is
+$\Gamma_{\mathbb R}-kA$ for $A$ the counterclockwise unit
+circle. The constant Laurent coefficient gives
+\[
+ \int_A e^{-x-q/x}\frac{dx}{x}
+      =2\pi i\sum_{d\ge0}\frac{q^d}{(d!)^2}.
+\]
+In the standard Gamma section, $\operatorname{Ch}(\mathcal O(k))=1+2\pi i k[\mathrm{pt}]$. Pairing with the small $J$-function at $z=-1$ therefore adds $k$ times the displayed period to the positive real period \cite[\S5]{GGI}. The costandard cycle subtracts it. Its standard label is $\mathcal O(-k)$.
+
+For the general calculation let $Y$ be a smooth projective
+toric Fano variety. Take real positive ray coefficients $c_i$ at a regular point in the small chart of \cite[\S3.1]{FZ}, with the real divisor logarithms. Write $\kappa$ for the correspondence taking an ample line bundle $L=\mathcal O(\sum l_iD_i)$ to the costandard dualizing sheaf on the interior of its moment polytope
+\[
+                P=\{m:\langle m,v_i\rangle\ge -l_i\},
+\]
+pushed to the angle torus. Write $C_F$ for the characteristic cycle of $\kappa F$ pulled back by the negative Legendre map $(u,m)\mapsto(m,-d\Phi(u))$ with $u=\log|x|$. Multiplying the covector by $2\pi$ to pass
+from radian to integral angle coordinates has no effect on this
+conic cycle or its orientation. Let $T$ be the mirror torus of $Y$.
+For $q$ sufficiently large the integral mirror isomorphism
+\[
+ I_c:R_c=H_{\dim Y}(T,\{\Re W_c>q\};\Z)\longrightarrow K_0(Y)
+\]
+is normalized by $I_c([\Gamma_{\mathbb R}])=[\mathcal O_Y]$,
+where $\Gamma_{\mathbb R}$ is the positive real torus. For this
+normalization see \cite[Theorems~4.11 and~4.14, \S4.3.1]{Iri}
+and \cite[Theorem~7.5 and Remark~7.6]{GHIKLS}.
+
+\begin{proposition}[Coherent duality for mirror cycles]\label{prop:cycleduality}
+For every perfect complex $F$ on $Y$ the signed characteristic cycle satisfies
+\begin{equation}\label{eq:cycledual}
+                  I_c([C_F])=[F^\vee],\qquad
+                  F^\vee=R\mathcal Hom(F,\mathcal O_Y).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+It suffices to treat ample line bundles. Indeed, line bundles
+generate toric $K_0$ as a ring \cite[Theorems~2.2 and 4.1]{San},
+and a product of line bundles is again a line bundle. For a very
+ample $B$ the Koszul complex of $\dim Y+1$ sections without common
+zero gives $(1-[B])^{\dim Y+1}=0$. Multiplying by $[LB^j]$
+expresses $[LB^j]$ in terms of the next $\dim Y+1$ twists.
+Working backwards from sufficiently large $j$ expresses $[L]$
+as an integral combination of ample classes.
+
+\smallskip
+\noindent\emph{Moving the real cycle.}
+For an ample $L$ we can see the dual by following the positive
+real cycle around a loop of coefficients. Turn the coefficients along $c_i(t)=c_i e^{2\pi i t l_i}$ for $0\le t\le1$ and take the outward conormal cycle of $tP$. In a Euclidean metric on the angle cover, the map taking $w$ to its nearest point $m_t\in tP$ and the normal covector $(w-m_t)^\flat$ parametrizes this cycle continuously down to $t=0$. At zero it gives the entire cotangent fibre over the origin, whose inverse image is $\Gamma_{\mathbb R}$. The real orientation induces the sign $(-1)^{\dim Y}$ on the zero-section piece for $t>0$, by the negative Legendre map. This is the multiplicity of the dualizing shift on the open polytope. At $t=1$ projection to the angle torus gives $C_L$.
+
+\smallskip
+\noindent\emph{Controlling the ends.}
+We use the potential of Lemma~\ref{lem:adapted} to keep this
+family of cycles in a common half-plane at infinity. Over a face of $tP$ with outward normal cone $-\sigma$ we have $d\Phi(u)\in\sigma$. On the compact set of directions $h_\Delta=1$ satisfying this cone condition for the homogeneous end, all rays outside $\sigma$ have $a_i\le1-\delta$ for some $\delta>0$. We may use one $\delta$ for the finitely many cones. For $t>0$, every monomial indexed by a ray in $\sigma$ has phase $2\pi(t l_i+\langle m_t,v_i\rangle)=0$. At $t=0$ every monomial is positive. Hence along the sweep at infinity,
+\[
+ \Re W_{c(t)}\ge (\min_i c_i)e^{h_\Delta(u)}-(\sum_i c_i)e^{(1-\delta)h_\Delta(u)} .
+\]
+The critical values stay bounded along the loop by finiteness
+of the critical incidence over the coefficient torus
+(Section~\ref{sec:chooseendpoint}). A single large ball in the
+parameter $w$ therefore has boundary mapping into the right
+half-plane beyond all critical values. Sweeping out this ball
+transports $\Gamma_{\mathbb R}$ to $C_L$ in relative homology.
+
+\smallskip
+\noindent\emph{Reading the monodromy.}
+The divisor relation $q(d)=\prod_i c_i^{D_i\cdot d}$ lifts this loop from $\tau$ to $\tau+2\pi i c_1(L)$. Expressed at the initial logarithm, continuation of the structure-sheaf section around this positive loop inserts $e^{-2\pi i c_1(L)}$ at $z=1$ by the divisor equation \cite[Proposition~2.10(ii)]{Iri}. This factor is exactly the modified Chern character of
+$L^\vee$. Thus $I_c([C_L])=[L^\vee]$, as required.
+\end{proof}

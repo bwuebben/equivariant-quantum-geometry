@@ -1,0 +1,107 @@
+\subsection{The interval for \texorpdfstring{$\mathcal O(2)$}{O(2)}}\label{sec:interval}
+
+Consider the second row of the table for $P=[0,2]$ on
+$\mathbb P^1$. Work on the cover of the angle circle, with base
+coordinate $m$, momentum $y$ and primitive $-y\,dm$. Over the
+open interval the normal cycle is the zero section. At $0$ it
+has a downward ray and at $2$ an upward ray. Both ends project
+to stopped directions over $0\in\mathbb R/\mathbb Z$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.39cm,y=1cm,every node/.style={font=\small}]
+\foreach \a/\titletext in {0/{Normal cycle},3.05/{Displaced ends},6.10/{Smooth disk}}{
+  \begin{scope}[shift={(\a,0)}]
+    \node at (1,1.61) {\titletext};
+    \draw[gray!65,thin] (-.23,0)--(2.23,0);
+    \foreach \j in {0,1,2}{
+       \draw[gray!70,densely dotted] (\j,-1.07)--(\j,1.07);
+       \node at (\j,-1.38) {$\j$};
+    }
+    \draw[gray] (-.22,1.08)--(2.22,1.08) (-.22,-1.08)--(2.22,-1.08);
+  \end{scope}
+}
+\draw[->] (-.46,-.41)--(-.46,.53) node[above] {$y$};
+\node at (8.48,-1.38) {$m$};
+\draw[very thick] (0,-1.08)--(0,0)--(2,0)--(2,1.08);
+\begin{scope}[shift={(3.05,0)}]
+  \draw[very thick] (.24,-1.08)--(.24,-.76)
+     .. controls (.24,-.49) and (0,-.53) .. (0,-.26)
+     --(0,0)--(2,0)--(2,.26)
+     .. controls (2,.53) and (1.76,.49) .. (1.76,.76)--(1.76,1.08);
+  \draw[->,thick] (-.05,-.84)--(.19,-.84);
+  \draw[->,thick] (2.05,.84)--(1.81,.84);
+\end{scope}
+\begin{scope}[shift={(6.10,0)}]
+  \draw[very thick] (.29,-1.08)--(.29,-.82)
+    .. controls (.29,-.31) and (.56,-.15) .. (1,0)
+    .. controls (1.44,.15) and (1.71,.31) .. (1.71,.82)
+    --(1.71,1.08);
+  \fill (1,0) circle (1.55pt);
+\end{scope}
+\foreach \a in {0,3.05,6.10}{
+  \begin{scope}[shift={(\a,0)}]
+   \foreach \i/\j in {0/-1.08,2/1.08}{
+     \draw[thick,fill=white] (\i,\j) circle (2.1pt);
+   }
+  \end{scope}
+}
+\end{tikzpicture}
+\caption{The interval on the angle cover. The horizontal edges
+represent the two directions at infinity. Open circles mark the
+ends of the normal cycle on the stop. The displacement moves both
+ends inward. The smooth disk is drawn schematically.}
+\label{fig:interval}
+\end{figure}
+
+\noindent\emph{Which way do we push?}
+On the unit cosphere the Reeb field is $-\operatorname{sgn}(y)
+\partial_m$. A positive push moves the lower end to
+$m=\varepsilon$ and the upper end to $m=2-\varepsilon$.
+Check this on the mirror $W=x+q/x$, $q>0$. At the lower end
+$|x|$ is large and $x$ has argument $2\pi\varepsilon$. At the
+upper end $|x|$ is small and $q/x$ has the same argument.
+Thus both ends approach the region just above the positive real ray.
+
+\smallskip
+\noindent\emph{Rounding the corners.}
+To replace the interval at $y=0$ by a graph over $y$, maximize
+$my-b(m)$ on $(0,2)$, where $b(m)=1-\log(m(2-m))$.
+The unique maximizer satisfies
+\[
+ y=b'(m)=\frac1{2-m}-\frac1m,\qquad
+ m(y)=1+\frac{y}{1+\sqrt{1+y^2}} .
+\]
+The graph passes through $(1,0)$ and approaches the two vertical
+rays as $y\to\pm\infty$. Replacing $b$ by $\lambda b$ gives
+$m(y/\lambda)$ for $\lambda>0$. As $\lambda$ decreases to zero
+the graph recovers the whole interval at height zero. Indeed each
+interior point $m$ occurs at height $\lambda b'(m)$. To obtain
+the disk on the right of Figure~\ref{fig:interval} we make the
+ends vertical at large $|y|$ and displace them as above
+(Section~\ref{sec:polytopedisk}).
+
+\smallskip
+\noindent\emph{The two classes.}
+A point $0<\xi<1$ of the angle circle has two lifts in $(0,2)$,
+namely $\xi$ and $\xi+1$. Over zero the only interior lift is $1$.
+Why do the endpoints contribute nothing? Test the normal cycle
+with the outward conormal of a small interval centred at a lift.
+At an interior lift the test shrinks to a fibre meeting the zero
+section once. At $0$ the left end lies outside $P$ and the right
+end has the wrong normal direction to meet the downward ray.
+Sliding the centre to the left and shrinking the interval
+separates the test from $P$ altogether. At $2$ slide to the right.
+Section~\ref{sec:stalkcalculation} justifies this test for the disk.
+
+The stalk Euler numbers are consequently $2$ off zero and $1$
+at zero, up to one sign for the disk. The costandard sheaf has
+Euler numbers $-2$ and $-1$ because of the dualizing shift.
+Thus the disk gives $\pm[\mathcal O(2)]$ before duality.
+On the period side the interval runs from $2$ to $0$, so the
+signed normal cycle is $\Gamma_{\mathbb R}-2A$ in the notation
+of Section~\ref{sec:cycledual}. It represents $\mathcal O(-2)$.
+After duality each calculation gives $[\mathcal O(-2)]$ up to
+sign. A single interval cannot tell us whether these signs agree.
+The three intervals of lengths $1,2,3$ determine the discrepancy
+up to one common shift.

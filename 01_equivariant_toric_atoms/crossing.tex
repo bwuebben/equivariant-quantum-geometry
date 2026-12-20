@@ -1,0 +1,26 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+                     every node/.style={font=\small}]
+\draw[->,thick] (0,.68)--(4.65,.68);
+\draw[->,thick] (2.2,0)--(4.65,0);
+\fill (0,.68) circle (1.7pt) node[left] {$r$};
+\fill (2.2,0) circle (1.7pt) node[left] {$f$};
+\node at (2.25,-1.12) {before};
+\draw[->,thin] (5.18,.14)--(6.04,.14);
+\begin{scope}[xshift=6.75cm]
+\draw[->,thick] (0,-.68)--(4.65,-.68);
+\draw[->,thick] (2.2,0)--(4.65,0);
+\draw[->,thick,dashed] (0,-.68)--(.34,-.68)
+ .. controls (1.05,-.68) and (.88,.68) .. (2.00,.68)
+ --(4.65,.68);
+\fill (0,-.68) circle (1.7pt) node[left] {$r$};
+\fill (2.2,0) circle (1.7pt) node[left] {$f$};
+\node at (2.25,-1.12) {after};
+\end{scope}
+\end{tikzpicture}
+\caption{A crossing of heights. The dashed path is transported
+from the left picture. The solid rays on the right are the new
+preferred paths. The ray from $f$ belongs to both systems.}
+\label{fig:crossing}
+\end{figure}

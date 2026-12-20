@@ -1,0 +1,192 @@
+\section{Introduction}\label{sec:intro}
+
+On $\mathbb P^1\times\mathbb P^1$ consider the full exceptional collection
+\[
+ \mathcal O,\qquad
+ \mathcal O(1,0),\qquad\mathcal O(0,1),
+ \qquad \mathcal O(1,1).
+\]
+The involution exchanging the factors interchanges the middle
+terms. Either order is possible. In the two directions the morphism
+groups are the cohomology of $\mathcal O(-1,1)$ and $\mathcal O(1,-1)$.
+Both vanish in every degree since $H^*(\mathbb P^1,\mathcal O(-1))=0$.
+
+Castravet and Tevelev ask whether a smooth projective toric variety
+$X$ admits a full equivariant exceptional collection for every
+finite group $\Gamma$ of automorphisms normalizing its dense torus
+\cite[Introduction and Definition~2.3]{CT}. The group should permute
+the objects up to isomorphism, with its orbits forming the blocks of
+a semiorthogonal decomposition of $D^b\mathrm{Coh}(X)$. Each object
+should also admit a linearization under its stabilizer.
+
+Keep the four bundles and enlarge the group. Let the involutions
+$z\mapsto-z$ and $z\mapsto1/z$ act on both factors simultaneously.
+They commute, but their lifts to $\mathcal O(1)$ on the line
+anticommute. Now the middle terms have a stabilizer under which
+neither can be linearized. All line bundles invariant under the
+whole group still admit linearizations. We shall see in
+Section~\ref{sec:square} why no change of collection can remedy this.
+
+Write $T_X$ for the dense torus of $X=X_\Sigma$ and $W_\Sigma$ for
+the automorphism group of its fan. The normalizer of $T_X$ in
+$\mathrm{Aut}(X)$ is $T_X\rtimes W_\Sigma$. The subgroup $W_\Sigma$
+fixes the identity of $T_X$, which allows us to lift the fan action.
+
+An object $E$ is exceptional if $\mathrm{RHom}(E,E)=\C$ in degree
+zero. An exceptional collection $(E_i)$ satisfies
+$\mathrm{RHom}(E_j,E_i)=0$ for $j>i$ and is full if it generates the
+derived category. We use inverse pullback for left actions.
+
+\begin{theorem}\label{thm:fan}
+Let $X$ be a smooth projective complex toric Fano variety.
+There is a full exceptional collection in $D^b\mathrm{Coh}(X)$
+permuted by $W_\Sigma$. Each object admits a linearization under its
+stabilizer in $W_\Sigma$.
+
+More generally, let $\Gamma\subset T_X\rtimes W_\Sigma$ be finite.
+The same collection is permuted by $\Gamma$. A full $\Gamma$-equivariant
+exceptional collection exists if and only if, for every $H\leq\Gamma$,
+every $H$-invariant line bundle on $X$ admits an $H$-linearization.
+When this holds, the given collection can be made $\Gamma$-equivariant.
+\end{theorem}
+
+\subsection*{From a line bundle to a complex}
+The fibre at the identity lets us normalize the action on an
+invariant line bundle. For a complex the fibre can vanish. What
+one-dimensional vector space can replace it?
+
+Suppose $H$ fixes the isomorphism class of an exceptional complex
+$E$. We use a determinant of cohomology. Its construction requires
+only a lift of $[E]$ to $H$-equivariant $K$-theory. Pair this lift
+with $E$ and take the alternating determinant of the Ext groups.
+The resulting line carries the same scalar obstruction as $E$,
+raised to the power $\chi(E,E)=1$. Dividing the chosen maps on $E$ by
+the scalars on this line gives the linearization.
+
+The lift of the class comes from the finite set of line bundles
+in the Thomsen collection. Erman, Hanlon, Liu and Zheng prove that they give an
+invariant full strong exceptional collection in the Cox category
+\cite[Theorem~A]{EHLZ}. On $X$ itself they need not be exceptional
+as a collection. We use them on $X\times X$, in the resolution of
+the diagonal of Hanlon, Hicks and Lazarev \cite{HHL}.
+
+The resolution expresses $[E]$ as an integral combination
+of orbit sums of these bundles. A linearization on a stabilizer lifts the
+corresponding sum by induction. In particular the criterion in Theorem~\ref{thm:fan}
+has a finite form involving just these stabilizers
+(Proposition~\ref{prop:finite}). This argument works without the
+Fano assumption. The Fano hypothesis enters in constructing the
+permuted collection.
+
+\subsection*{How the permutation arises}
+A first guess for the indexing set is the set of torus-fixed points.
+Already inversion on $\mathbb P^1$ exchanges those points and acts
+trivially on $K_0$. The mirror $x+x^{-1}$ gives the desired action
+instead. Inversion fixes both critical points $1$ and $-1$.
+
+On the square the mirror is
+\[
+                    x+x^{-1}+y+y^{-1}.
+\]
+Its critical points $(1,1)$ and $(-1,-1)$ have values $4$ and $-4$.
+The other two, $(1,-1)$ and $(-1,1)$, have the same value $0$ and
+are exchanged by the involution interchanging $x$ and $y$. This gives
+the permutation of the four bundles with which we began. Which
+of the two fixed bundles belongs to $(1,1)$? We return to this
+question in Section~\ref{sec:squareclasses}.
+
+The coincidence at zero is forced. A symmetry of a function fixes
+every critical point whose value occurs only once. Thus a construction
+which first makes all critical values distinct can lose the action
+we seek. We make the critical points Morse while preserving the
+symmetry. For each value we choose a single path in the plane. Its
+vanishing disks, one per critical point over that value, are disjoint
+in the total space.
+
+Call the two disks over zero $D_s$ and $D_t$. We change the projection
+near them, keeping both disks and the stopped symplectic manifold fixed
+(Figure~\ref{fig:commonpaths}). In the order $(D_s,D_t)$ the backward
+morphisms from $D_t$ to $D_s$ vanish. In the order $(D_t,D_s)$ the
+same calculation gives vanishing from $D_s$ to $D_t$. We can combine
+these conclusions precisely because the two calculations concern the
+same objects in the same category.
+
+For generation we arrange that each disk is the cocore of a
+Weinstein handle. There is a second source of generators, the
+linking disks at the fibre where wrapping stops. A product
+neighbourhood running out to this fibre allows us to find these
+disks before the handles are attached (Figure~\ref{fig:handles}).
+
+We follow the fan action through the geometric comparison of
+Fang, Hu, Sun and Zhou \cite{FHSZ}. In the cotangent model the
+coherent--constructible correspondence identifies the action on
+the disks with toric pullback.
+
+\subsection*{Which classes do the objects represent?}
+A full exceptional collection gives an integral basis of $K_0(X)$. The toric Gamma theorem of Galkin and
+Iritani \cite[Theorem~6.4]{GI} gives another integral basis from
+asymptotic solutions of the quantum connection. At a semisimple
+point the normalized asymptotic columns are labelled by the primitive
+idempotents. When two
+idempotents have the same Euler value, the corresponding solutions
+have the same exponential factor. We ask for the individual classes
+even in this case.
+
+Theorem~\ref{thm:maincombined} gives a fixed semisimple parameter
+at which a permuted collection realizes this basis for every admissible
+lifted phase. The collection may depend on the phase. We
+use the same disks twice. One equivalence tells us how the group
+acts. A second, obtained by comparison with the cycles of ample
+line bundles, tells us which class each disk represents. The two
+images of a disk need not be isomorphic.
+
+How can we recover the action on the second collection? The
+theorem of Bondal and Orlov on autoequivalences reduces the
+problem to detecting a permutation in $K$-theory modulo two.
+Here the first collection enters again. Changing signs has no
+effect modulo two, whereas distinct members of a permutation
+basis remain distinct (Proposition~\ref{prop:ordinarymarking}).
+
+\subsection*{Organization of the paper}
+The main argument occupies Sections~\ref{sec:intro}--\ref{sec:squareclasses}.
+For the question of Castravet and Tevelev one can stop after
+Section~\ref{sec:coherenttransport}. Section~\ref{sec:reduction}
+reduces Theorem~\ref{thm:fan} to constructing a permuted collection.
+Sections~\ref{sec:compactmirror}--\ref{sec:coherenttransport}
+construct it without using quantum cohomology.
+Appendices~\ref{app:boundary}--\ref{app:handles} supply the geometric
+arguments deferred in Sections~\ref{sec:compactmirror}
+and~\ref{sec:disks}. The classes already give a permutation basis of the
+geometric $K$-group of every form over an arbitrary field,
+answering Merkurjev and Panin \cite[after Corollary~7.8]{MP}
+in the Fano case (Corollary~\ref{cor:forms}).
+
+Sections~\ref{sec:exist}--\ref{sec:raycalibration} prove
+Theorem~\ref{thm:maincombined}. On a first reading one can pass
+directly from its statement to Section~\ref{sec:squareclasses}.
+There we determine which bundle corresponds to $(1,1)$ and
+distinguish the two classes over zero by pairing each with
+$\mathcal O(1,0)$.
+
+\subsection*{Further results}
+Sections~\ref{sec:example}--\ref{sec:hodgeatoms} may be read
+selectively. Neither main theorem depends on them.
+Sections~\ref{sec:example}--\ref{sec:surfaces} examine how far the
+calculation on the square extends to other mirrors, products and
+del Pezzo surfaces.
+
+Section~\ref{sec:fieldmodels} takes up the arithmetic question
+left open by Corollary~\ref{cor:forms}. Over which fields can
+the objects themselves be defined? Corollary~\ref{cor:fanfield}
+gives rational models on the split variety and a decomposition by
+Galois orbits on its forms in characteristic zero.
+
+Section~\ref{sec:hodgeatoms} follows the Euler values over a
+nonarchimedean base. Where the number of distinct values is maximal,
+the full quantum algebra is finite \'etale
+(Theorem~\ref{thm:atomcover}).
+
+\subsection*{Acknowledgements}
+The author used large language models for literature exploration,
+coding, mathematical arguments, drafting and revision, and adversarial
+reading.

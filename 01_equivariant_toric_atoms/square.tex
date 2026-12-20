@@ -1,0 +1,113 @@
+\section{The four classes on the square}\label{sec:squareclasses}
+
+Which of the two fixed terms in the opening collection belongs
+to the point $(1,1)$? To answer this we must specify the phase
+and the integral framing. We can do the calculation on the two
+projective lines separately. In particular it gives an independent
+way to distinguish the two columns with the same exponential.
+
+Put $q=t^2$ on each factor, $t>0$, and use real divisor logarithms.
+The mirror of one factor is $t(x+x^{-1})$. The change of variable
+$\xi=tx$ gives $\xi+q/\xi$ and preserves the oriented positive real axis.
+For the hyperplane class $h$ the relation $h\star h=t^2$ gives
+\[
+       e_\pm=\tfrac12(1\pm h/t),\qquad u_\pm=\pm2t .
+\]
+The signs on the subscripts refer to the critical points $x=\pm1$.
+We use the lifts $\varphi=-\pi/4$ and $\varphi=\pi/4$ with no full
+turn of the logarithm of $z$. In each calculation we choose the
+signs of the normalized columns to give positive rank.
+
+\subsection*{One factor}
+At $t=1$ the column for $+2$ is subdominant on the positive real
+axis. Its line is the Gamma line of $\mathcal O$ by Gamma
+conjecture I for projective space
+\cite[Proposition~3.3.1 and Theorem~5.0.1]{GGI}. Indeed the two
+sectors both contain that axis, and the space of solutions with
+growth bounded by a power of $z$ after multiplication by $e^{2/z}$
+there is one-dimensional. Moving $t$ along the positive real axis
+preserves the order for either of the two phases. Flat transport
+in the divisor coordinate therefore gives the same label at small
+$t$ \cite[Proposition~2.5.1]{GGI}. Equivalently this is the
+positive real thimble used to normalize $I_c$ in
+Proposition~\ref{prop:cycleduality}. The class is primitive and
+has positive rank, hence $b_+=[\mathcal O]$.
+
+Write $b_-$ in rank and degree coordinates as $(r,d)$. On
+$\mathbb P^1$ the Euler form is
+\[
+           \chi((r,d),(r',d'))=rr'+rd'-dr'.
+\]
+The two columns are semiorthonormal in decreasing order of
+$\operatorname{Im}(e^{-i\varphi}u)$
+\cite[Proposition~2.6.4, Remark~2.6.5 and Lemma~3.4.6]{GGI}.
+Thus $r^2=1$, so that the sign convention is possible and gives
+$r=1$. The vanishing backward pairing now determines the degree
+on each side of the real direction.
+\[
+\begin{array}{ccll}
+ \varphi & \text{order}&\text{backward pairing}&b_-\\ \midrule
+ -\pi/4 & (+,-)& \chi(b_-,b_+)=1-d=0 & [\mathcal O(1)]\\
+  \pi/4 & (-,+)& \chi(b_+,b_-)=1+d=0 & [\mathcal O(-1)] .
+\end{array}
+\]
+One can read the crossing of Section~\ref{sec:markedpaths}
+directly from this table. The critical point at $2t$ is in front
+and its ray survives. The Euler sequence on the projective line
+gives
+\[
+         [\mathcal O(-1)]=2[\mathcal O]-[\mathcal O(1)] .
+\]
+Since $\chi(\mathcal O,\mathcal O(1))=2$, this is the mutation
+formula for the rear point, with the sign chosen to give rank one.
+The change of degree occurs at a wall of phases even though the
+critical points have stayed fixed.
+
+\newpage
+\subsection*{Two factors}
+At the split divisor parameter the quantum algebra is the tensor
+product, with $h_i\star h_i=t^2$ in the two factors. The normalized
+solutions are tensor products as well. To see the normalization,
+the two divisor equations act on their respective factors, and
+the classical divisor exponential splits. After removing it the
+constant Novikov coefficient is the identity. The divisor equations
+determine every other coefficient recursively. At bidegree $(a,b)$
+with $a+b>0$ the operator for $H=h_1+h_2$ is
+$z(a+b)I+\operatorname{ad}(H\cup)$, invertible by nilpotence of
+the commutator. Thus the descendant solution is the tensor product.
+The grading and first Chern class operators add, and the Gamma
+class and Chern character multiply. Finally on a common sector of
+opening greater than $\pi$ the tensor of the two columns has
+leading vector the normalized tensor idempotent after removal of
+the summed exponential. Uniqueness identifies the individual
+column even when the sum is zero.
+
+Write $\mathcal O(a,b)$ for its class in the table. The rows are
+in the order for the negative phase. Each idempotent is
+$e_{\operatorname{sgn}x}\otimes e_{\operatorname{sgn}y}$.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$(x,y)$ & Euler value & $\varphi=-\pi/4$ & $\varphi=\pi/4$\\
+\midrule
+$( 1, 1)$ & $4t$ & $\mathcal O$ & $\mathcal O$\\
+$(-1, 1)$ & $0$ & $\mathcal O(1,0)$ & $\mathcal O(-1,0)$\\
+$( 1,-1)$ & $0$ & $\mathcal O(0,1)$ & $\mathcal O(0,-1)$\\
+$(-1,-1)$ & $-4t$ & $\mathcal O(1,1)$ & $\mathcal O(-1,-1)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the positive phase read the rows upwards. Each column of
+bundles in its indicated order is a full exceptional collection,
+by taking external products of the corresponding full pair on
+$\mathbb P^1$. In the first column we have recovered the four
+bundles with which we began. The two entries in the middle have
+the same exponential factor $1$. Their leading vectors are
+proportional to $e_-\otimes e_+$ and $e_+\otimes e_-$ respectively.
+The factor exchange interchanges these two vectors, just as it
+interchanges the two bundles. At the negative phase, for example,
+\[
+ \chi(\mathcal O(1,0),b_{(-1,1)})=1,\qquad
+ \chi(\mathcal O(1,0),b_{(1,-1)})=0 .
+\]
+The second equality comes from the vanishing with which we began.

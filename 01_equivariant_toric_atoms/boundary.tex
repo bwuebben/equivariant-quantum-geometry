@@ -1,0 +1,51 @@
+\section{Truncating the mirror}\label{app:boundary}
+
+The order in which we cut off the base and the fibres matters.
+To make the field point out along $|w|=R$ we shall add a large
+multiple $\kappa$ of base area. We must therefore choose $R$
+without knowing how large $\kappa$ will be. We use $F=W^{-1}(R)$,
+the primitive $\lambda$ of the logarithmic metric and the plane
+primitives $\alpha_c$ of Proposition~\ref{prop:compactpair}.
+
+\begin{proof}[Proof of Proposition~\ref{prop:compactpair}]
+\emph{A uniform bound on the critical set.}
+Outside the cutoff support the new primitive is $-d\Psi\circ J$ for $\Psi=\Phi+\kappa|W|^2/4$. All its critical points there lie in a compact set independent of $\kappa\ge0$. Indeed at an escaping sequence of critical points the logarithmic and angular differentials, in the notation of Lemma~\ref{lem:rayest}, give
+\[
+         d\phi_{u/r}=-b\,\overline{(W/A)} B_r,
+                    \qquad b=\kappa A^2/(2r)\ge0.
+\]
+Pass to a limit $S=\lim W/A=\sum b_i$. The scalar multiplying $B_r$ stays bounded since $B\ne0$. If $S=0$, pairing the limiting equation with $e$ gives $2\phi(e)=0$. If $S\ne0$, $b$ has a finite nonnegative subsequential limit and the same pairing gives $2\phi(e)=-\lim b\,h_\Delta(e)|S|^2\le0$. This proves the compact bound without first bounding the coefficient of $|W|^2$.
+
+Enlarge that compact set to contain the cutoff support and choose $R$ above all its image moduli, uniformly for the family. Thus $F$ is a fibre of the original ray potential for every parameter. Cut it at a regular level $L'$ of $\Phi$ above the threshold of Lemma~\ref{lem:rayest}. The resulting $F_0$ has outward fibre Liouville field. That field is the projection of $\nabla\Phi$, of norm $O(1+r)$. Its complete flow identifies $F$ with the completion of $F_0$, since $\Phi$ is proper and increases strictly beyond the level. In complex dimension one $F_0=F$ is a finite set.
+
+\smallskip
+\noindent\emph{A product at the fibre boundary.}
+For the horizontal boundary we need an exterior trivialization over the whole disk $|w|\le R$, including its critical values. Use radial transport from $R$ in a larger disk centred there, writing $w-R=\rho e^{i\vartheta}$. A lift starting sufficiently far out moves logarithmic distance less than one. Indeed as long as it remains within this distance, its speed over the bounded segment is exponentially small in its initial $r$, by Lemma~\ref{lem:rayest}. Reverse transport gives the same bound. Consequently transport identifies an exterior of $F$ times the disk with a neighbourhood of the entire end over the disk, through the common holomorphic submersion. All finite-order derivatives of the lifted unit vectors are bounded by a polynomial in $r$ times $e^{-\delta r}$. To see this, differentiate the metric dual of $d\operatorname{Re}W$ or $d\operatorname{Im}W$ divided by its squared length. Each derivative of $W$ is $O(A)$, the denominator is bounded below by a constant times $A^2$, and the metric and its inverse have polynomial derivative bounds by homogeneity. Differentiating the radial flow equation gives the same estimates for its displacement from the identity.
+
+In these coordinates the pulled-back primitive has the form
+\[
+                     \lambda_F+dQ+b_0\,d\vartheta .
+\]
+Here $Q$ is its integral along the lifted radius. Subtracting $dQ$ fixes its vertical restriction by exact transport and kills its radial component. The remaining base one-form is smooth in Cartesian coordinates at the origin. Pairing the radial horizontal vector with the angular vector gives the positive horizontal area, so $\partial_\rho b_0>0$ on the punctured disk. Its area density at the origin is positive as well. Let $\gamma$ be an invariant cutoff on the reference fibre, one sufficiently far out and zero on a compact core containing $F_0$ and near the inner boundary of the trivialization. The radial construction of \cite[Lemma~2.2]{Kea}, in the relative form needed here, replaces $\lambda$ by
+\[
+  \lambda_s=\lambda_F+\big((1-s\gamma)b_0+s\gamma\rho^2/2\big)d\vartheta
+                     +d\big((1-s\gamma)Q\big),\qquad 0\le s\le1.
+\]
+This extends by the original primitive on the core. Each $d\lambda_s$ has the same vertical restriction and positive horizontal area. In its top exterior power the radial derivative of the angular coefficient is $(1-s\gamma)\partial_\rho b_0+s\gamma\rho$ and all its fibre derivatives disappear. The base pullback $\kappa\pi_y^*d\alpha_0$ preserves this positivity, also on the regular core by the bracket calculation and at a critical point by $d\pi_y=0$. The primitives on $F$ restrict exactly to $\lambda_F$.
+
+\smallskip
+\noindent\emph{The two boundary faces.}
+Extend the function $\Phi|_F$ from the exterior product, constantly along the base, to a smooth invariant exhaustion $l$ over the closed disk. For $L$ large truncate by $|\pi_y|\le R$, $l\le L$. This is a common domain because the functions agree off the compact cutoff support, on which the base inequality is strict. Take $L$ above $L'$ and the values of $l$ on the compact set chosen at the start of the proof, and sufficiently large that the horizontal face lies wholly in the product chart with $\gamma=1$. There $\Lambda_s=\lambda_s+\kappa\pi_y^*\alpha_0$ differs from
+\[
+                     \lambda_F+s\alpha_R+\kappa\alpha_0
+\]
+by a one-form $\epsilon_s$ whose norm and first derivatives decay exponentially times a polynomial in $r$. Indeed $Q$ and its derivatives have this bound by the radial integral and the flow estimates. In Cartesian coordinates the remaining base covector is evaluated on transported base vectors, themselves exponentially small, before subtracting $dQ$. Use the fibre metric times the Euclidean base metric for these estimates.
+
+The product Liouville field is the sum of the fibre gradient and the base field $(w-sR/(s+\kappa))/2$. For $\kappa\ge1$ its norm is $O(1+r)$ and the inverse product two-form is uniformly bounded. Subtracting the two Liouville equations bounds the error in the field by a constant times $\|\epsilon_s\|+(1+r)\|d\epsilon_s\|$. Lemma~\ref{lem:rayest} gives $dl(Z_F)\ge a^2r^2$ on the horizontal face. On the exterior vertical face the product field increases $|w|^2$ at rate at least $R^2/2$. Thus increasing $L$ if necessary yields outwardness on the horizontal face, and the exterior vertical estimate holds past a fixed compact set, uniformly in $s$ and $\kappa\ge1$. On the remaining compact portion of $|w|=R$, the horizontal two-form and primitive for $\lambda_s$ have bounded coefficients, uniformly in $s$. Adding $\kappa d\alpha_0$ and $\kappa\alpha_0$ on those planes makes the projected field tend uniformly to $w/2$. Now fix $\kappa$ large. Round the corners using a smooth maximum of the face functions. Both outward derivatives are positive there, and the rounding avoids that compact set and misses $F_0$ over $w=R$. This gives the actual boundary inclusion with its fixed primitive.
+
+\smallskip
+\noindent\emph{The two endpoints of the deformation.}
+At $s=0$ the Liouville field is complete. On the end decompose $\nabla\Phi$ into its vertical part and its orthogonal horizontal part. If $B_0=\|\nabla\operatorname{Re}W\|^2$, the horizontal metric for $\Lambda_0$ is multiplied by $1+\kappa B_0$, and the vertical metric is unchanged. The extra horizontal term in $\nabla\Psi$ for this new metric has norm at most $\kappa|W|\sqrt{B_0}/(2(1+\kappa B_0))$. Since $|W|=O(A)$ and $\sqrt{B_0}\ge c A$ on the end, the full field is $O(1+r)$. Outside the rounded domain, $\Psi$ is proper and increases strictly under this field by the initial compact critical-point bound. Every backward trajectory therefore reaches the boundary in finite time. This identifies the completion with all of $T$. Along the straight small parameter homotopy to $W$ the primitive differences $\kappa(\pi_y^*\alpha_0-W^*\alpha_0)$ have compact support in the interior. Moser transport is exact and fixed near the boundary. At an invariant parameter all choices in the homotopy and the resulting field are invariant.
+
+Finally $s=1$ gives the product primitive near the horizontal face. On the unrounded domain subtract $\pi_y^*(\alpha_R+\kappa\alpha_0)$ from $\Lambda_1$. The resulting primitive is exactly $\lambda_F$ on that collar and retains the symplectic form on each regular fibre. Near a critical point the subtracted base two-form in $d\lambda-\pi_y^*d\alpha_R$ vanishes at the point and is of type $(1,1)$ in the holomorphic Morse chart. The form is therefore Kähler on a smaller chart. These are the compact exact Lefschetz conditions of \cite[Definitions~2.12--2.17]{McL} at a Morse parameter when each critical fibre contains a single critical point. If several critical points share a value the construction retains all their individual Morse germs in the same fibre.
+\end{proof}

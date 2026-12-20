@@ -1,0 +1,88 @@
+\section{Exceptional collections and the Gamma basis}\label{sec:exist}
+
+Tensor the collection of Theorem~\ref{thm:fan} by an ample
+line bundle invariant under the fan group, for instance
+$\omega_X^{-1}$ in positive dimension. The permutation is the
+same and all the morphism complexes are unchanged. The basis of
+$K_0(X)$ has changed. Indeed the induced automorphism sends the
+unit to the class of the ample bundle, which has a different
+determinant. What distinguishes a particular basis?
+
+On the mirror of the square, the symmetry interchanges the two
+critical points at zero. It says nothing about which fixed class
+to attach to the point of value $4t$. Quantum cohomology supplies
+a label for each point, even for the two at zero. We give the
+calculation on the square in Section~\ref{sec:squareclasses}.
+
+Write
+$H=H^{\rm even}(X,\C)$ and $\mu=\dim H$. A semisimple quantum product
+expresses $H$ as a product of $\mu$ copies of $\C$. Their units are the
+primitive idempotents. Multiplication by the Euler field is diagonal
+in this basis, with eigenvalues $u_s$ that may repeat. A phase
+$\varphi$ is admissible if distinct values have distinct heights
+$\operatorname{Im}(e^{-i\varphi}u_s)$. A real lift of the angle fixes
+the branch for the asymptotic solutions. We use the integral framing
+of Section~\ref{sec:lattice}.
+
+\begin{theorem}\label{thm:maincombined}
+Let $X$ be a smooth projective complex toric Fano variety and $G$ a finite group of fan automorphisms. There is a $G$-fixed semisimple parameter $\tau$ in convergent big quantum cohomology on the large-radius branch of $X$. Write $S$ for its primitive idempotents and $u_s$ for the eigenvalue of quantum multiplication by the Euler field on the factor $s$. At each admissible lifted phase $\varphi$ there is a full exceptional collection $(E_s)_{s\in S}$ in $D^b\mathrm{Coh}(X)$ such that
+\[
+      (f_{g^{-1}})^*E_s\simeq E_{gs},\qquad
+      \mathrm{RHom}(E_s,E_{s'})=0\quad(s\ne s',\ u_s=u_{s'}).
+\]
+The order is that of decreasing $\operatorname{Im}(e^{-i\varphi}u_s)$, with arbitrary order among tied values. With compatible signs of the normalized idempotents, the Gamma-framed sections of the $[E_s]$ are the individual normalized asymptotic columns. In particular $s\mapsto[E_s]$ induces an isomorphism $\Z[S]\simeq K_0(X)$ of integral $G$-modules.
+\end{theorem}
+
+The ample twist shows why it does not suffice to know the
+permutation of the $C_s=U(D_s)$. To specify their classes we
+first have to match two sets of labels. The mirror map identifies
+the retained critical points with the primitive idempotents
+(Proposition~\ref{prop:cluster}). The integral Gamma theorem then
+assigns a basis vector $b_s\in K_0(X)$ to each of them
+(Section~\ref{sec:lattice}).
+
+What if the equivalence that computes the classes of the disks
+loses the symmetry of $U$? Proposition~\ref{prop:ordinarymarking}
+shows that it suffices to obtain the classes $\pm b_s$, even
+without keeping track of the action. We can therefore leave the
+fixed locus and pass to a mirror with distinct critical values.
+Section~\ref{sec:markedpaths} explains how to bring the answer
+back across crossings. At the new parameter we compare the
+classes given by sheaves and by periods, using ample line bundles
+as generators (Section~\ref{sec:raycalibration}).
+
+\subsection{The toric mirror map}
+The invariant perturbation of Lemma~\ref{lem:morse} takes place in
+a finite space of monomials. To put it in the family of Coates, Corti,
+Iritani and Tseng \cite{CCIT}, we rescale the coefficients.
+For $k\in N$, express $k=\sum_i\Psi_i(k)v_i$ in the smallest cone containing it, with $\Psi_i(k)\ge0$ and zero coefficients off the cone. The coefficients are integral by smoothness. Set $h(k)=\sum_i\Psi_i(k)$ and $d(k,l)=\Psi(k)+\Psi(l)-\Psi(k+l)$. The latter vector lies in the effective cone and in the curve lattice, of anticanonical degree $h(k)+h(l)-h(k+l)$ \cite[(2.5), Lemma~2.7]{CCIT}. Specialize the Novikov monomials by $Q_t^d=t^{c_1(X)\cdot d}$ with $t>0$ small. To see convergence at large radius, use the ampleness bound $c_1(X)\cdot d\ge c\|d\|$ on the closed effective cone for some $c>0$. The coefficients of a convergent Novikov series in lattice coordinates have exponential bounds by the Cauchy inequalities. For $t$ small, $t^{c_1(X)\cdot d}$ dominates this growth, and the number of lattice points of bounded norm grows at most polynomially.
+
+Choose the set $\mathcal A$ of Section~\ref{sec:compactmirror} large enough to contain zero, a lattice basis and its negatives, and indices whose classical toric monomial classes form a basis of $H$. The latter exist by the classical limit used in \cite[proof of Corollary~7.3]{CCIT}. For the resulting $F_t(x;y)$ the extra monomials
+can create additional critical points far out on the torus.
+This is why the direction of the following map matters.
+
+\begin{lemma}\label{lem:quot}
+For $t>0$ sufficiently small and $y$ near $y^*$, there is a surjective unital homomorphism
+\[
+ \Jac(F_t(\cdot;y))\longrightarrow (H,\star_{\sigma(Q_t,y),Q_t})
+\]
+which is equivariant over the action on parameter space. Here $\Jac$ denotes the ordinary Laurent polynomial ring modulo the logarithmic derivatives, and $\sigma$ is the normalized analytic mirror map.
+\end{lemma}
+\begin{proof}
+In the finite toric extension of \cite[Theorems~4.28, 5.13, 7.2]{CCIT}, set the equivariant parameters to zero. Denote the derivatives of the mirror map by $a_k=\partial\sigma/\partial y_k$. The unital algebra comparison sends the monomial $w_k$ indexed by $k$ to $a_k$. Monomial multiplication and the logarithmic derivative relations read
+\[
+ a_0=1,\qquad a_k\star a_l=Q^{d(k,l)}a_{k+l},\qquad
+ \sum_{k\in\mathcal A}\langle m,k\rangle y_ka_k=0\quad(m\in N^\vee).
+\]
+To use these identities analytically, express every index in $\mathcal A$ as a sum of signed basis vectors. Enlarge the finite extension by the partial sums of these expressions and their $G$-translates. Derivatives with these auxiliary indices are evaluated with their parameters set to zero. Compatibility with finite extensions is proved in \cite[proof of Theorem~5.13]{CCIT}. There are now only finitely many identities to specialize. Mirror-map convergence and convergence of the big product give a common analytic neighbourhood for them. The extended variables do not enlarge the support of $F_t$ after restriction.
+
+We check that the normalization of the mirror map respects the fan action. In the localization formula \cite[Definition~4.15, (4.11)]{CCIT}, relabel all rays, monomial indices and curve degrees by $g$. The balancing equation and the effective exponents are preserved by $\Psi(gk)=g\Psi(k)$. The divisor factors, exponentials in the logarithms of ray parameters and coefficient products are relabelled term by term. On the twisted de Rham module use the action carrying $w_k\omega$ to $w_{gk}\omega$, where $\omega$ is the ordered logarithmic volume form. It is geometric transport multiplied by the inverse determinant character. On the unital algebra the action is the ordinary one on monomials. The normalized negative factor in the Birkhoff factorization of this localization map is unique. Relabelling preserves its normalization at $z=\infty$, and a positive change of source frame leaves it unchanged. The quantum fundamental solution is natural by transport of the stable-map spaces. The coefficient of $z^0$ in $zM(\sigma,z)1=z1+\sigma+O(z^{-1})$ thus gives $\sigma(gQ,gy)=g\sigma(Q,y)$. Here $(gQ)^d=Q^{g^{-1}d}$ on points. In particular $Q_t$ is fixed.
+
+Put $b_k=t^{-h(k)}a_k$. The multiplication identities along the chosen paths become $b_k b_l=b_{k+l}$ and $b_{e_i}b_{-e_i}=1$. Hence $x^{e_i}\mapsto b_{e_i}$ defines a homomorphism from $\C[N]$ carrying $x^k$ to $b_k$ for $k\in\mathcal A$. The chosen basis derivatives specialize at $(Q,y)=(0,y^*)$ to the chosen classical basis. Their determinant remains nonzero after shrinking. Thus the map is surjective. The last displayed relation annihilates each logarithmic derivative of $F_t$, so the map factors through its Jacobian algebra. The relabelling identity for $\sigma$ gives the equivariance on differentiating.
+\end{proof}
+
+At fixed $t>0$ multiplication of the $k$th parameter by $t^{h(k)}$ is an invertible change of coordinates respecting $G$. Lemma~\ref{lem:morse} now gives invariant parameters arbitrarily close to $y^*$ where the source in Lemma~\ref{lem:quot} is a product of fields. Every quotient of a finite product of copies of $\C$ has this same form. The target, of rank $\mu$, therefore has $\mu$ primitive idempotents. In the convention $Q=1$ the primary divisor equation places this product at
+\[
+                   \tau=\sigma(Q_t,y)+(\log t)c_1(X).
+\]
+Take the real logarithm. This is a fixed parameter in the branch issuing from large radius. The descendant framing in these divisor coordinates is the one in \cite[\S2.3, Proposition~2.4]{Iri}. This proves the existence assertion of Proposition~\ref{thm:main}. In dimension zero the assertion follows directly for a point.

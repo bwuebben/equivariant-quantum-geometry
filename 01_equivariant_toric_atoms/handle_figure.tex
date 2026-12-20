@@ -1,0 +1,47 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+                    every node/.style={font=\small}]
+\begin{scope}
+\fill[black!7] (0,0) circle (.79);
+\fill[black!7] (.35,-.14) rectangle (2.32,.14);
+\draw[black!55] (0,0) circle (2.33);
+\draw[black!50,densely dashed] (0,0) circle (1.48);
+\draw (0,0) circle (.79);
+\foreach \a in {28,59,90,121}{
+  \draw[very thick] (\a:1.48)--(\a:2.33);
+  \fill (\a:1.48) circle (1.85pt);
+}
+\draw[->,thick] (.79,0)--(2.23,0);
+\filldraw[fill=white] (.79,0) circle (1.7pt);
+\filldraw[fill=white] (2.33,0) circle (1.7pt);
+\node at (0,0) {$0$};
+\node at (1.50,-.36) {page};
+\node[above right] at (2.30,0) {$R$};
+\node[left] at (121:1.9) {$D_i$};
+\node at (0,-1.10) {$r<1$};
+\node at (0,-2.75) {base after separation};
+\end{scope}
+\begin{scope}[xshift=6.7cm]
+ \draw[black!55] (0,0) circle (2.33);
+ \fill[black!7] (-2.2,-.42) rectangle (2.2,.42);
+ \draw[->] (-1.98,0)--(1.97,0);
+ \draw[thick] (-1.63,1.65) .. controls (-1.0,1.23) and (1.0,1.23) .. (1.63,1.65);
+ \draw[thick] (-1.63,-1.65) .. controls (-1.0,-1.23) and (1.0,-1.23) .. (1.63,-1.65);
+ \node[above] at (0,1.37) {attaching region};
+ \node[below] at (0,-1.37) {attaching region};
+ \node[above] at (0,.42) {product near the page};
+ \node[below] at (-1.13,-.42) {incoming};
+ \node[below] at (1.13,-.42) {outgoing};
+ \draw[thick] (-1.11,-.26) .. controls (-.65,-.23) and (-.65,.23) .. (-1.11,.26);
+ \draw[thick] (1.01,-.26) .. controls (1.47,-.23) and (1.47,.23) .. (1.01,.26);
+ \node at (0,-2.75) {transport of a page linking disk};
+\end{scope}
+\end{tikzpicture}
+\caption{On the left the four outgoing disks of the square project to
+the heavy segments starting at radius one. The shaded region is a
+product. On the right, schematically, a small linking disk at the
+page can be chosen before the handles are attached. Its neighbourhood
+is unchanged by attachment.}
+\label{fig:handles}
+\end{figure}

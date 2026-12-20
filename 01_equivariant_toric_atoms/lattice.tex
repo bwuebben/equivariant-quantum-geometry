@@ -1,0 +1,27 @@
+\section{The integral asymptotic basis}\label{sec:lattice}
+
+\begin{proposition}\label{thm:main}
+On the calibrated large-radius branch there is a semisimple point fixed by $G$. At every such fixed point with a $G$-compatible descendant framing, its normalized Gamma asymptotic columns, with suitable signs, induce an integral $G$-module isomorphism $\Z[S]\simeq K_0(X)$ for each admissible lifted phase.
+\end{proposition}
+\begin{proof}
+Existence was proved in Section~\ref{sec:exist}. Consider a fixed semisimple parameter $\tau$ as above. Write $e_s$ for its primitive idempotents, and $u_s$ for the eigenvalue of the Euler element on $e_s$. If $\tau_j$ has cohomological degree $2j$, this element is $E=c_1(X)+\sum_j(1-j)\tau_j$. The pairing is Frobenius, so $(e_s,e_t)=0$ for $s\ne t$ and $h_s=(e_s,e_s)\ne0$. An automorphism permutes the idempotents themselves. As $h_s$ is constant on each orbit, choosing a square root once on each orbit gives normalized columns $\Psi_s=e_s/\sqrt{h_s}$ permuted without signs.
+
+Choose a real lift $\varphi$ of an admissible direction, parallel to none of the nonzero differences $u_s-u_t$. Put $U_\tau=\mathrm{diag}(u_s)$. The asymptotic fundamental matrix $Y$ of the quantum connection satisfies $Y(z)e^{U_\tau/z}\to\Psi$ on a sector $|\arg z-\varphi|<\pi/2+\epsilon$ for some $\epsilon>0$. Existence and uniqueness hold at coalesced values by \cite[Proposition~2.5.1]{GGI}. If $P_g$ is the permutation matrix of the action on $S$, then $P_gU_\tau=U_\tau P_g$ and $g\Psi=\Psi P_g$. The matrix $gY P_g^{-1}$ is flat and has the same normalized limit. Uniqueness yields $gY=Y P_g$. This argument fixes the whole leading matrix even when two exponential factors coincide.
+
+To pull this conclusion back to $K$-theory, let $S(\tau,z)$ denote the usual descendant fundamental solution. With $\mu_{\rm gr}$ the grading operator and $\rho=c_1(X)\cup{}$, the integral framing is
+\[
+ \mathfrak{s}_\tau(v)=(2\pi)^{-\dim(X)/2}S(\tau,z)z^{-\mu_{\rm gr}}z^\rho
+ \widehat\Gamma_X(2\pi i)^{\deg/2}\mathrm{ch}(v).
+\]
+Transport by an automorphism preserves the virtual classes, cotangent lines and evaluation maps, with curve classes relabelled. Hence $g S(\tau,z)=S(g\tau,z)g$ in the descendant calibration. Each of the remaining factors is natural under pullback. Algebraic $K_0(X)$ maps isomorphically to the torsion-free topological $K$-group by \cite[Theorems~2.2, 4.1 and Remark~3.2]{San}. The Chern character is injective on this lattice after passage to complex cohomology, and the Gamma class has constant term one. In particular $\mathfrak{s}_\tau$ is injective.
+
+Continue the columns and the calibrated sections on the universal cover of $\C^*$ to the same lift of $\arg z=0$, as in \cite[\S4.3]{GI}. By the integral toric Gamma theorem \cite[Theorem~6.4]{GI}, the columns of $Y$ are the images of an integral basis $b_s$. The choices of signs above change these basis vectors by the same signs. For each $g$ we obtain
+\[
+ \mathfrak{s}_\tau(g b_s)=g\mathfrak{s}_\tau(b_s)=Y_{gs}
+                         =\mathfrak{s}_\tau(b_{gs}).
+\]
+Injectivity proves the basis assertion of Proposition~\ref{thm:main}. The argument takes place at the divisor-shifted $Q=1$ parameter, so the calibration agrees with that of the integral theorem.
+\end{proof}
+
+\section{Changing the equivalence and the phase}\label{sec:objects}
+For the semisimple product of Proposition~\ref{thm:main} the primitive idempotents determine a finite $G$-set, with an invariant function $s\mapsto u_s$. For a categorical decomposition it matters whether the coincidences among the $u_s$ can be read on actual objects. In a semisimple Frobenius manifold the canonical coordinates $u_s$ have linearly independent differentials, also at a point where some values agree \cite[\S2.5]{GGI}. The group preserves the Euler field and permutes the idempotents, hence permutes the corresponding local coordinates. Thus the fixed germ has one independent coordinate per orbit. At a generic point of this germ two values agree precisely on the same orbit.

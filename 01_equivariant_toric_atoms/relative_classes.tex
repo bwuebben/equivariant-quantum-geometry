@@ -1,31 +1,284 @@
-\section{Calibrating the equivalence at a regular ray}\label{sec:raycalibration}
+\section{Comparing sheaves and periods on generators}\label{sec:raycalibration}
 
-At the regular tuple $a$ the periods of the Laurent polynomial are known. We must compare them with a functor whose source is the particular stopped category $\mathcal C_a$. We use a second path for this purpose, joining $a$ to $*$ by interpolation of the \emph{real} logarithms of the ray coefficients. No vanishing path is transported through a collision on this second path. The quantities we follow are the far fibre and the cycles associated with ample line bundles. They remain defined when critical points in the interior coalesce.
+\subsection{Two computations of the same class}\label{sec:twocomputations}
+Fix the positive tuple $a$ of Section~\ref{sec:chooseendpoint}.
+Let $D$ be the preferred thimble of a critical point $s$ of $W_a$.
+Its period identifies the corresponding Gamma column, up to
+orientation. Which coherent sheaf class does $D$ give?
 
-\subsection{The class of a geometric brane}
-For a compact Liouville domain $Y$ with contact boundary $C$ and closed stop $Q\subset C$, set $H(Q)=H_n(Y,C\setminus Q;\Z)$. In the rest of this section we work without the group, fix an ordered lattice frame, and transport the corresponding square root of the squared volume and the frame of the background bundle. The grading orients a rank-one disk: on a positively oriented frame the phase of the volume is $e^{\pi i\vartheta}$ for the chosen lift $\vartheta$ of the squared phase. Shifting the grading by one reverses the orientation. Denote by $\ell_Q(L)$ the relative class of its oriented truncation, and use the same notation for any similarly decorated cylindrical Lagrangian with trivial rank-one coefficients.
+There is a second kind of disk for which we can do both
+calculations. Take an ample line bundle $L=\mathcal O(P)$.
+On the sheaf side we recognize the open polytope $P^\circ$.
+On the period side we recognize its normal cycle $C_P$, whose
+class corresponds to $L^\vee$ by
+Proposition~\ref{prop:cycleduality}. Taking the derived dual on
+the sheaf side gives the following comparison.
+\[
+ \begin{array}{@{}lcc@{}}
+  \toprule
+   & \text{Sheaf class after duality} & \text{Class from periods}\\
+  \midrule
+  \text{Preferred thimble at }s & {?} & \pm b_s\\
+  \text{Disk from }P & \pm[L^\vee] & \pm[L^\vee]\\
+  \bottomrule
+ \end{array}
+\]
+We will prove the second row and use it to fill the missing
+entry in the first. Two points require care. Both rules must
+respect relations in $K_0$, and independent signs on a basis
+would leave us unable to distinguish a sum from a difference.
 
-First identify the rightward relative group at a ray tuple $c$. Take a regular value $w_\delta=Re^{i\delta}$ for small $\delta>0$, and choose $q<R\cos\delta$ above the real parts of all critical values and compact perturbation images. Denote the compact page at $w_\delta$ by $P_\delta$, the truncated marked page at $R$ by $F^-$, and the full mirror torus by $T$. The comparison $J_c$ is the following pair of inclusions, read from left to right:
+On $\mathbb P^1$ the second difficulty has a simple solution.
+Consider the relation
+\[
+     [\mathcal O(-3)]=2[\mathcal O(-2)]-[\mathcal O(-1)] .
+\]
+If a linear map takes each class on the right to itself up to
+sign, preserving the line on the left forces the signs to agree.
+One extra ample bundle will do the same job in every dimension.
+
+\subsection{Comparison on ample classes}\label{sec:amplecomparison}
+We work without the group. The geometry of the two maps is
+developed in Sections~\ref{sec:branegeometry}--\ref{sec:stalkcalculation}.
+
+\smallskip
+\noindent\emph{The sheaf class.}
+Transport the stopped category at $a$ to the cotangent model of
+Section~\ref{sec:coherenttransport}. Denote this equivalence by
+$T_*:\mathcal C_a\to\mathcal C_\infty$. Use the covariant
+microlocalization $\mu_{\rm FZ}$ from sheaves to branes,
+with cotangent primitive $-y\,dm$ in integral angle coordinates
+\cite[Theorem~5.1]{FZ}. Passing to coherent sheaves and taking the derived dual gives
+\[
+ V=D_X\circ\kappa^{-1}\circ\mu_{\rm FZ}^{-1}\circ T_*
+       :\mathcal C_a^{\rm op}\longrightarrow\mathrm{Perf}(X).
+\]
+This is a complex-linear equivalence. We identify
+$K_0(\mathcal C_a^{\rm op})=K_0(\mathcal C_a)$ on objects.
+
+\smallskip
+\noindent\emph{The period class.}
+A brane must end away from the stop. A cycle for a period must
+end where the exponential decays. A page just above the stopped
+page satisfies both conditions. Using this page to pass from one
+boundary condition to the other gives the middle arrow in
+\[
+ K_0(\mathcal C_a)\xrightarrow{\,c_a\,}H_a
+       \xrightarrow{\,J_a\,}R_a\xrightarrow{\,I_a\,}K_0(X).
+\]
+Here $H_a=H_n(Y,\partial Y\setminus F^-;\Z)$ for a truncation
+$Y$ with marked page $F^-$, and $R_a$ is the relative group for
+the right half-plane in Section~\ref{sec:cycledual}. The last map
+is the integral mirror isomorphism. The first arrow requires a proof that relations among brane
+classes hold also among their fundamental classes.
+
+\begin{lemma}\label{lem:braneclass}
+There is an integral isomorphism $c_a:K_0(\mathcal C_a)\to H_a$
+sending each graded cylindrical brane with trivial rank-one
+coefficients to its relative fundamental class, oriented by the
+grading as in Section~\ref{sec:branegeometry}. Along a deformation or a change of section as in
+Lemma~\ref{lem:geometrictransport}, let $T_*$ denote categorical
+transport and $T_H$ relative homology transport. Then
+$T_Hc_a K_0(T_*)^{-1}$ has the same property at the endpoint.
+The assertion holds also on replacing a ribbon stop by its core.
+\end{lemma}
+
+We prove the lemma in Section~\ref{sec:branegeometry}. Its
+transport assertion lets us make a disk in the cotangent bundle
+and compute its class back at $a$.
+
+\begin{proposition}\label{prop:comparison}
+There is a single sign $\epsilon\in\{1,-1\}$ such that
+\begin{equation}\label{eq:raymarking}
+       K_0(V)=\epsilon\, I_a J_a c_a
+       \quad\text{on } K_0(\mathcal C_a).
+\end{equation}
+If $\epsilon=-1$, composing $V$ with the shift $[1]$ gives equality
+with $I_a J_a c_a$.
+\end{proposition}
+
+\begin{proof}[Proof assuming Lemmas~\ref{lem:braneclass}, \ref{lem:positivepush} and~\ref{lem:stalkprobe}]
+By the spanning argument in Proposition~\ref{prop:cycleduality}
+and duality, we can choose
+ample line bundles $L_1,\ldots,L_\mu$ such that
+the classes $w_i=[L_i^\vee]$ form a basis of $K_0(X)\otimes\mathbb Q$.
+We want one more ample bundle $L_*$ with
+\[
+                [L_*^\vee]=\sum_i d_i w_i,\qquad d_i\ne0
+                \quad\text{for every }i .
+\]
+Take $L_*=\bigotimes_i L_i^{m_i}$. Each $d_i$ is a polynomial
+in the $m_j$, since the Chern character is rationally injective
+and $\exp(-\sum_j m_j c_1(L_j))$ truncates in degree $2n$.
+At the $i$th coordinate vector the polynomial $d_i$ takes the
+value one. The product of these polynomials is therefore
+nonzero. Since positive integral tuples are Zariski dense, we
+can choose such a tuple at which the product is nonzero.
+The resulting $L_*$ is ample.
+
+\smallskip
+\noindent\emph{The two calculations on one disk.}
+Make the geometric choices simultaneously for these $\mu+1$
+bundles. For each $L=\mathcal O(P)$ on the list, take the
+graded cotangent disk $B_P$ constructed in
+Section~\ref{sec:polytopedisk} and put $x_P=[T_*^{-1}B_P]$.
+By Lemma~\ref{lem:stalkprobe} its constructible sheaf has class
+$\pm[\kappa L]$. Thus $K_0(V)(x_P)=\pm[L^\vee]$.
+
+On the cycle side let $C_P^+$ be the small positive Reeb push
+of the normal cycle, displacing its ends off the stop. Denote
+the oriented relative class of the disk by $\ell_{Q_\infty}(B_P)$,
+where $Q_\infty$ is the cotangent stop. We have
+\[
+\begin{aligned}
+ T_H c_a(x_P)&=\ell_{Q_\infty}(B_P)
+                       &&\text{by Lemma~\ref{lem:braneclass},}\\
+              &=\pm[C_P^+] &&\text{by smoothing in Section~\ref{sec:polytopedisk},}\\
+              &=\pm T_H J_a^{-1}[C_P] &&\text{by Lemma~\ref{lem:positivepush}.}
+\end{aligned}
+\]
+Cancelling $T_H$ and applying Proposition~\ref{prop:cycleduality}
+gives $I_a J_a c_a(x_P)=\pm[L^\vee]$. The signs of the sheaf
+and cycle calculations may differ.
+
+\smallskip
+\noindent\emph{One sign for all the classes.}
+Since $V$ is an equivalence, we can form
+$A=(I_a J_a c_a)K_0(V)^{-1}$ on $K_0(X)$. We have
+$Aw_i=\epsilon_i w_i$ and
+$A[L_*^\vee]=\epsilon_*[L_*^\vee]$ for signs
+$\epsilon_i,\epsilon_*$. Hence
+\[
+         \sum_i d_i\epsilon_i w_i=\epsilon_*\sum_i d_i w_i .
+\]
+Every $d_i$ is nonzero, so every $\epsilon_i$ equals $\epsilon_*$.
+Thus $A=\epsilon_*\,\mathrm{id}$ over $\mathbb Q$ and also over
+$\mathbb Z$, since $K_0(X)$ is torsion-free. This proves
+\eqref{eq:raymarking}. A shift by one negates the induced map on
+$K_0$.
+\end{proof}
+
+\input{interval}
+
+\subsection{From geometric branes to relative homology}\label{sec:branegeometry}
+For the comparison just made we need to pass between the two
+boundary conditions and to carry fundamental classes along the
+path to the cotangent bundle. We do this before constructing
+the disks $B_P$.
+
+\smallskip
+\noindent\emph{The comparison page.}
+For a compact Liouville domain $Y$ with contact boundary $C$ and closed stop $Q\subset C$, set $H(Q)=H_n(Y,C\setminus Q;\Z)$. Fix an ordered lattice frame, and transport the corresponding square root of the squared volume and the frame of the background bundle. The grading orients a rank-one disk by requiring that on a positively oriented frame the phase of the volume be $e^{\pi i\vartheta}$ for the chosen lift $\vartheta$ of the squared phase. Shifting the grading by one reverses the orientation. Denote by $\ell_Q(L)$ the relative class of its oriented truncation, and use the same notation for any similarly decorated cylindrical Lagrangian with trivial rank-one coefficients.
+
+For ray coefficients $c$, let $Y$ be a truncation of the mirror
+torus for $W_c$ as in Lemma~\ref{lem:regularpath}. Take a regular value $w_\delta=Re^{i\delta}$ for small $\delta>0$, and choose $q<R\cos\delta$ above the real parts of all critical values and compact perturbation images. Denote the compact page at $w_\delta$ by $P_\delta$, the truncated marked page at $R$ by $F^-$, and the full mirror torus by $T$. We abbreviate the two relative groups by
+\[
+ \begin{aligned}
+   H_c&=H(F^-)=H_n(Y,\partial Y\setminus F^-;\Z),\\
+   R_c&=H_n(T,\{\operatorname{Re}W_c>q\};\Z).
+ \end{aligned}
+\]
+Define $J_c:H_c\to R_c$ by inverting the left inclusion and
+applying the right one in
 \begin{equation}\label{eq:relativejunction}
  H(F^-)\ \xleftarrow{\ \sim\ }\ H_n(Y,P_\delta;\Z)\
        \xrightarrow{\ \sim\ } H_n(T,\{\operatorname{Re} W_c>q\};\Z).
 \end{equation}
-For the first arrow, the vertical boundary is the mapping torus of the fibre and the horizontal boundary is the product of its frontier with a disk. Cutting the vertical boundary along a full page away from its outer collar leaves the inner fibre times an open interval. In the remaining binding collar, the base and collar coordinates form a disk with a radial slit running in from its outer edge to the truncated page frontier. This region and its overlap with the inner region both retract fibrewise to the binding: the transverse factors are the slit disk and a product of two open intervals. The homotopy pushout therefore identifies the inclusion of $P_\delta$ in the page complement as a homotopy equivalence. One may move the truncation frontier through regular collar levels before this calculation, round the corner away from a slightly smaller $P_\delta$, and restore its collar afterwards. With empty binding one simply cuts the mapping torus. For the second arrow, $Y\hookrightarrow T$ is a homotopy equivalence by completion at the central ray. Along the positive coefficient path the rounded domains are smoothly isotopic in $T$ by extension of their compact family of embeddings. Over the half-plane in \eqref{eq:relativejunction} horizontal lifting along straight segments to $w_\delta$ is complete on each finite segment by Lemma~\ref{lem:rayest}. This retracts the half-plane preimage onto its full fibre, whose compact truncation has only a collar removed. The sequence of a pair proves both isomorphisms. In the moving horizontal truncations the boundary product used here is the one obtained from exterior parallel transport in Proposition~\ref{prop:compactpair}; isotoping regular horizontal levels in this exterior gives the same page inclusions. A thimble ending at another small positive angle may be capped to $P_\delta$ within the outer circle. Both the cap and the outgoing tail lie in the indicated right half-plane for a sufficiently small angular interval.
 
-\begin{lemma}\label{lem:braneclass}
-On $\mathcal C_a$ there is an integral isomorphism $c_a:K_0(\mathcal C_a)\to H(F^-)$ sending every geometric brane as above to its oriented class. Along a deformation or change of section as in Lemma~\ref{lem:geometrictransport}, if $T_*$ is the categorical equivalence and $T_H$ is ordinary relative transport, the map $T_Hc_a K_0(T_*)^{-1}$ on the endpoint likewise gives the fundamental class of every such brane. The same holds on replacing a ribbon stop by its core.
-\end{lemma}
 
-\begin{proof}
-At the uncut regular ray use the exact Lefschetz presentation with the marked page. Cut the open book at this page to obtain a Liouville sector. Its free ideal boundary is a contact neighbourhood of a complementary page up to deformation: the vertical open book cut at one angle is trivial over an interval and joins the product binding chart. This is the Lefschetz example of \cite[Examples~1.4, 2.19--2.20]{GPSI}. The resulting cutoff Reeb field has no periodic orbit by \cite[Lemma~2.36]{GPSI}; the acceleration $H^*(Y_{\rm sec},\partial Y_{\rm sec})\to SH^*(Y_{\rm sec},\partial Y_{\rm sec})$ is an isomorphism by \cite[Proposition~4.42]{GPSI}.
+For the first arrow, the vertical boundary is the mapping torus of the fibre and the horizontal boundary is the product of its frontier with a disk. Cutting the vertical boundary along a full page away from its outer collar leaves the inner fibre times an open interval. In the remaining binding collar, the base and collar coordinates form a disk with a radial slit running in from its outer edge to the truncated page frontier. This region and its overlap with the inner region both retract fibrewise to the binding because the transverse factors are the slit disk and a product of two open intervals.
 
-Apply the categorical Chern character to a perfect brane, then the open--closed map and inverse acceleration. Take its degree-$n$ component and use Poincaré--Lefschetz duality. In the compact sector the face relative in cohomology is complementary to the free face where our truncations end. The result is a homomorphism to $H(F^-)\otimes\C$. For the grading conventions of \cite{GPSI}, fold degrees modulo two before the trace and project from parity $n$ after inverse acceleration. The ordinary background frame supplies the Spin structure from the graded oriented relative Pin brane. Folding preserves determinant lines, signs of rigid counts and their parity; it extends to twisted complexes and retracts. The counts over orientation lines extend to $\C$. Morita invariance gives the trace on the perfect envelope. On a geometric brane its identity class goes to the acceleration of its Gysin class by \cite[Proposition~5.13]{GPSI}; after duality this is precisely $\ell(L)$. The sector-to-stopped inclusion carries the brane to the same brane with its collar. In the reverse direction an admissible brane can be moved into the sector by an isotopy avoiding the stop \cite[Lemma~3.8]{GPS}, with the same relative chain class.
+The homotopy pushout therefore identifies the inclusion of $P_\delta$ in the page complement as a homotopy equivalence. One may move the truncation frontier through regular collar levels before this calculation, round the corner away from a slightly smaller $P_\delta$, and restore its collar afterwards. With empty binding one simply cuts the mapping torus.
+
+For the second arrow, $Y\hookrightarrow T$ is a homotopy equivalence by completion at the central ray. Along the positive coefficient path the rounded domains are smoothly isotopic in $T$ by extension of their compact family of embeddings. Over the half-plane in \eqref{eq:relativejunction} horizontal lifting along straight segments to $w_\delta$ is complete on each finite segment by Lemma~\ref{lem:rayest}. This retracts the half-plane preimage onto its full fibre, whose compact truncation has only a collar removed. The sequence of a pair proves both isomorphisms.
+
+In the moving horizontal truncations the boundary product used here is the one obtained from exterior parallel transport in Proposition~\ref{prop:compactpair}. The page inclusions are unchanged up to isotopy when the regular horizontal levels vary in this exterior. A thimble ending at another small positive angle may be capped to $P_\delta$ within the outer circle. Both the cap and the outgoing tail lie in the indicated right half-plane for a sufficiently small angular interval.
+
+\smallskip
+\noindent\emph{The path to the cotangent bundle.}
+In Section~\ref{sec:markedpaths} we followed the critical
+points and so had to detour around the discriminant. To carry
+the distant page and the polytope cycles to the cotangent
+model, we can take a simpler path. Interpolate the real logarithms
+of the coefficients of $W_c$ from $a$ to $*=(t,\ldots,t)$.
+The boundary estimates of Lemma~\ref{lem:regularpath} apply to
+the compact pairs along this path even at a degenerate interior
+critical point. The total form remains Kähler since $W_c$ is
+holomorphic.
+
+At $*$ carry the pair to the positive conic link by Lemma~\ref{lem:equivariantlink}. Reflect momentum, writing $m=\theta/(2\pi)$ and $y=-2\pi p$, so the primitive becomes $-y\,dm$ and the conormal cones in $y$ are the negative fan cones. Here the base angle stays fixed up to the change of units.
+In Section~\ref{sec:coherenttransport} we used the cotangent lift
+of inversion, which also reversed the base angle. Write $Y_\infty$ for the compact cotangent domain, $Q_\infty$
+for the image of the stop in its boundary, and $\mathcal C_\infty$
+for the corresponding category. Thus the two transports used in the proof of Proposition~\ref{prop:comparison} are
+\[
+  T_*:\mathcal C_a\longrightarrow\mathcal C_\infty,\qquad
+  T_H:H_a\longrightarrow
+  H_\infty=H_n(Y_\infty,\partial Y_\infty\setminus Q_\infty;\Z).
+\]
+Here $H_\infty$ uses the core as stop. We justify this last change in the proof below.
+
+\begin{proof}[Proof of Lemma~\ref{lem:braneclass}]
+The thimbles give bases on both sides. Matching these bases
+would tell us little about the image of a disk constructed from
+a polytope. The open--closed map computes the image of every
+geometric brane at once.
+
+\smallskip
+\noindent\emph{The fundamental class at $a$.}
+Use the exact Lefschetz presentation of $W_a$ with its marked
+page. We specify the contact form supporting the boundary open
+book \cite[Definition~2.17]{GPSI}. Near the binding the product
+form is $\alpha_B+r^2d\theta/2$, where $\alpha_B$ is the binding
+form and $r$ is the rescaled base radius of
+Lemma~\ref{lem:charts}. Multiply by $(1+r^2/2)^{-1}$ near $r=0$.
+On the rounded corner the fibre term is $I\alpha_B$, with $I$
+the fibre Liouville coordinate, decreasing as we approach the
+vertical face. Continue the multiplier with negative derivative
+until $I$ has negative derivative, then let it decrease smoothly
+to a positive constant within the rounding. The coefficient of
+$\alpha_B$ thus has negative derivative along the open page
+collar, so the differential is symplectic there. On the vertical
+face the rescaled form restricts on each page to a positive
+constant times the fibre primitive. Rescaling preserves the contact
+structure and the marked core. With empty binding no change is
+needed.
+
+Cutting at the marked page gives a Liouville sector whose free
+ideal boundary deforms to a contact neighbourhood of a
+complementary page \cite[Examples~1.4 and~2.19]{GPSI}.
+It therefore admits, up to deformation, a cutoff Reeb field
+without periodic orbits. By \cite[Lemma~2.36 and
+Proposition~4.42]{GPSI} the acceleration
+$H^*(Y_{\rm sec},\partial Y_{\rm sec})\to
+SH^*(Y_{\rm sec},\partial Y_{\rm sec})$ is an isomorphism.
+
+Apply the categorical Chern character to a perfect brane, then the open--closed map and inverse acceleration. Take its degree-$n$ component and use Poincaré--Lefschetz duality. In the compact sector the face relative in cohomology is complementary to the free face where our truncations end. The result is a homomorphism to $H(F^-)\otimes\C$.
+
+For the grading conventions of \cite{GPSI}, fold degrees modulo two before the trace and project from parity $n$ after inverse acceleration.
+
+The ordinary background frame supplies the Spin structure from the graded oriented relative Pin brane. Folding preserves determinant lines, signs of rigid counts and their parity and extends to twisted complexes and retracts. The counts over orientation lines extend to $\C$. Morita invariance gives the trace on the perfect envelope.
+
+On a geometric brane its identity class goes to the acceleration of its Gysin class by \cite[Proposition~5.13]{GPSI}. Duality takes this to precisely $\ell_{F^-}(L)$. The sector-to-stopped inclusion carries the brane to the same brane with its collar. In the reverse direction an admissible brane can be moved into the sector by an isotopy avoiding the stop \cite[Lemma~3.8]{GPS}, with the same relative chain class.
 
 The dragged distinguished disks at $a$ form a full exceptional collection by Lemma~\ref{lem:regularpath}. Their integral classes form a basis by triangularity and fullness. Their thimbles form the integral relative handle basis over a regular page, hence also a basis in \eqref{eq:relativejunction}. The map just constructed therefore lands exactly in the integral lattice and is an isomorphism there. This argument leaves the grading and coefficients of the original Grothendieck group in place.
 
-We verify the assertion for inverse arrows as well. In the fixed contact boundary let $A\subset B$ be convex thickenings with one inward contact flow $\psi$ satisfying $\psi^\epsilon B\subset A$. For a brane $L$ avoiding $A$, lift $\psi^{-u}$ near infinity by its homogeneous Hamiltonian cut off towards the interior. Its image $L_u$ still avoids $A$, and $L_\epsilon$ avoids $B$. Exact isotopy identifies the two representatives in the $A$-stopped category. Its trace has side in $C\setminus A$, so the inclusion $H(B)\to H(A)$ sends $\ell_B(L_\epsilon)$ to $\ell_A(L)$. This homology inclusion is an isomorphism: in the nested sequence $B\supset A\supset\psi^\epsilon B\supset\psi^\epsilon A$ the shrink composites have homotopy inverses given by contact expansion extended over a collar. These same maps implement ordinary transport for nearby moving thickenings. A slightly enlarged common thickening contains them all, and a uniform finite contraction lies inside all of them. A chain allowed for the enlargement stays allowed throughout the short interval and gives the transport of its class. Subdivide the interval as in Lemma~\ref{lem:geometrictransport}.
+\smallskip
+\noindent\emph{Compatibility with transport.}
+A stop-forgetting functor preserves the geometric representative.
+We must also follow a brane in the inverse direction, when its
+boundary may meet the larger stop.
 
-Finite inward contractions of a thickening decrease to its core. Their open complements exhaust the core complement, so any finite chain or homology between finite chains occurs at a finite stage. The inclusion into the core-complement relative group is thus an isomorphism. It factors through the ribbon-complement group. For surjectivity to this intermediate group expand the boundary of a chain avoiding the ribbon by the inverse flow until it avoids the thickening. The negative contraction sends the ribbon into itself, so this trace stays in the ribbon complement. The same representative argument for branes uses a compact link disjoint from the core and one finite shrink missing that link. Thus the relative map agrees on the actual branes in both directions at all junctions; no transport of a singular core by a diffeomorphism is needed.
+In the fixed contact boundary let $A\subset B$ be convex thickenings with one inward contact flow $\psi$ satisfying $\psi^\epsilon B\subset A$. For a brane $L$ avoiding $A$, lift $\psi^{-u}$ near infinity by its homogeneous Hamiltonian cut off towards the interior. Its image $L_u$ still avoids $A$, and $L_\epsilon$ avoids $B$. Exact isotopy identifies the two representatives in the $A$-stopped category. Its trace has side in $C\setminus A$, so the inclusion $H(B)\to H(A)$ sends $\ell_B(L_\epsilon)$ to $\ell_A(L)$.
+
+To see that this inclusion is an isomorphism, observe that in the nested sequence $B\supset A\supset\psi^\epsilon B\supset\psi^\epsilon A$ the shrink composites have homotopy inverses given by contact expansion extended over a collar.
+
+These same maps implement ordinary transport for nearby moving thickenings. A slightly enlarged common thickening contains them all, and a uniform finite contraction lies inside all of them. A chain allowed for the enlargement stays allowed throughout the short interval and gives the transport of its class. Subdivide the interval as in Lemma~\ref{lem:geometrictransport}.
+
+Finite inward contractions of a thickening decrease to its core. Their open complements exhaust the core complement, so any finite chain or homology between finite chains occurs at a finite stage. The inclusion into the core-complement relative group is thus an isomorphism. It factors through the ribbon-complement group. For surjectivity to this intermediate group expand the boundary of a chain avoiding the ribbon by the inverse flow until it avoids the thickening. The negative contraction sends the ribbon into itself, so this trace stays in the ribbon complement.
+
+The same representative argument for branes uses a compact link disjoint from the core and one finite shrink missing that link. Thus the relative map agrees on the actual branes in both directions without requiring a diffeomorphism of singular cores.
 \end{proof}
 
-Follow the compact pairs with the uncut $W_c$ on the positive path from $a$ to $*$. The face estimates of Lemma~\ref{lem:regularpath} concern only the regular boundary annuli and hold even if the interior has a degenerate critical point. The total native form is Kähler there since $W_c$ is holomorphic. At $*$ carry the pair to the positive conic link by Lemma~\ref{lem:equivariantlink}. At this endpoint reflect momentum, writing $m=\theta/(2\pi)$ and $y=-2\pi p$, so the primitive becomes $-y\,dm$ and the conormal cones in $y$ are the negative fan cones. This is a strict change of coordinates. Denote the composite equivalence by $T_*$, and the transport of relative homology by $T_H$. To calibrate it, let $P$ run over integral ample moment polytopes and write $C_P$ for the signed cycle of \eqref{eq:cycledual}. We shall calculate $T_H J_a^{-1}[C_P]$ on the cotangent end and realize the answer by an actual disk.
+We can now work entirely with relative cycles to determine which
+displacement of a normal cycle gives the prescribed period.
